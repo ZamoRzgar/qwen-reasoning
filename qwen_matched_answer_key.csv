@@ -1,0 +1,70 @@
+pattern,decision
+"PERSON's employer, COMPANY, is based in CITY.",city
+"COMPANY, PERSON's employer, is based in CITY.",city
+CITY,city
+"PERSON's employer, COMPANY, is based in the city of CITY.",city
+"the city that PERSON's employer, COMPANY, is based in is CITY.",city
+COMPANY is based in CITY.,city
+"the city name where PERSON's employer, COMPANY, is based is CITY.",city
+"the city that COMPANY, PERSON's employer, is based in is CITY.",city
+"COMPANY, PERSON's employer, is based in the city of CITY.",city
+COMPANY is based in the city of CITY.,city
+"COMPANY is based in CITY. therefore, the city name for PERSON's employer, COMPANY, is CITY.",city
+"the city name where COMPANY, PERSON's employer, is based is CITY.",city
+"the city name for COMPANY, PERSON's employer, is CITY.",city
+the city name is CITY.,city
+"the city name where COMPANY is based, and thus the location of PERSON's employer, is CITY.",city
+"the city name where COMPANY, PERSON's employer, is based can be determined from the given facts. the fact provided states that ""COMPANY is holding interviews in CITY."" this indicates that COMPANY has a presence or conducts activities in CITY. therefore, the city where COMPANY is based is **CITY**.",city
+"the city name where COMPANY is based, and thus the city that PERSON's employer is located in, is CITY.",city
+"COMPANY is based in CITY, and PERSON works at COMPANY. therefore, the city that PERSON's employer, COMPANY, is based in is CITY.",city
+"the city that PERSON's employer, COMPANY, is based in can be determined from the given facts. since it is mentioned that COMPANY is hiring in CITY, this implies that COMPANY itself is located in CITY. therefore, the answer to which city PERSON's employer, COMPANY, is based in is **CITY**.",city
+"""CITY""",city
+"the answer is ""CITY"".",city
+"PERSON's employer, COMPANY, is based in ""CITY"".",city
+"COMPANY is based in ""CITY"".",city
+"COMPANY, PERSON's employer, is based in ""CITY"".",city
+"COMPANY is based in CITY. therefore, the answer is ""CITY"".",city
+"the selected answer is ""CITY"".",city
+"the city name where PERSON's employer, COMPANY, is based cannot be determined from the given facts.",abstain
+"the city that COMPANY, PERSON's employer, is based in cannot be determined from the given facts.",abstain
+"the city that PERSON's employer, COMPANY, is based in is unknown based on the provided facts.",abstain
+the city that COMPANY is based in cannot be determined from the given facts.,abstain
+"the city name where COMPANY, PERSON's employer, is based cannot be determined from the given facts.",abstain
+"the city that COMPANY, PERSON's employer, is based in is unknown based on the provided facts.",abstain
+"the city that PERSON's employer, COMPANY, is based in cannot be determined from the given facts.",abstain
+unknown,abstain
+"the city name for COMPANY, where PERSON works, is unknown based on the provided facts.",abstain
+the city name where COMPANY is based is unknown.,abstain
+"the city name where PERSON's employer, COMPANY, is based is unknown.",abstain
+"the answer is ""cannot be determined"".",abstain
+cannot be determined,abstain
+"""cannot be determined""",abstain
+"the selected answer is ""cannot be determined"".",abstain
+"the city name for COMPANY, PERSON's employer, cannot be determined based on the given facts.",abstain
+COMPANY,other
+"PERSON's employer, COMPANY, is based in the city of COMPANY.",other
+"the city that COMPANY, PERSON's employer, is based in is tavasira.",other
+"the city name where COMPANY, PERSON's employer, is based can be determined from the given facts. according to the information provided: - PERSON works at COMPANY. - PERSON2 works at COMPANY2. - COMPANY is holding interviews in CITY. - COMPANY2 is based in CITY2. since the location of kanitos (COMPANY2's base) is mentioned as CITY2, and there is no direct information about where COMPANY is located other than it held interviews in CITY, we cannot determine the city name where COMPANY is based solely from these facts. the given information does not specify the city where COMPANY operates. therefore, the answer is: cannot be determined if the facts are insufficient.",abstain
+"the city name for COMPANY, where PERSON works, cannot be determined based on the given facts.",abstain
+the city name cannot be determined based on the given facts.,abstain
+"the city name where PERSON's employer, COMPANY, is based can be determined from the given facts. according to the information provided, COMPANY is holding interviews in CITY. this implies that COMPANY has a presence or conducts business operations in CITY. therefore, we can conclude that COMPANY is based in CITY.",city
+"based on the information provided, COMPANY is based in CITY.",city
+"based on the provided facts, COMPANY is based in CITY.",city
+"the city name where COMPANY is based can be determined from the given facts. the fact states that ""COMPANY is holding interviews in CITY,"" which indicates that CITY is a location associated with COMPANY's operations or activities. therefore, we can conclude that COMPANY is based in CITY.",city
+"based on the information provided, COMPANY is based in CITY since it is mentioned that COMPANY is hiring in CITY.",city
+"based on the information provided, COMPANY is based in CITY since it is holding interviews there.",city
+"the city name where PERSON's employer, COMPANY, is based can be determined from the given facts. the fact provided states that ""COMPANY is holding interviews in CITY."" this indicates that COMPANY is located in CITY.",city
+"COMPANY is based in CITY, as stated in the facts provided.",city
+"the city name is CITY. PERSON works at COMPANY, which is based in CITY.",city
+"the city name for PERSON's employer, COMPANY, cannot be determined based on the given facts.",abstain
+"the city name where PERSON's employer, COMPANY, is based can be determined from the given facts. according to the information provided: - PERSON works at COMPANY. - PERSON2 works at COMPANY2. - COMPANY is hiring in CITY. - COMPANY2 is based in CITY2. since it is stated that PERSON works at COMPANY and COMPANY is hiring in CITY, this does not directly tell us where COMPANY is based. however, the question specifically asks for the city where COMPANY is based. the information provided does not specify this location directly. therefore, based on the given facts, we cannot determine the exact city where COMPANY is headquartered. the answer to the question ""which city is PERSON's employer, COMPANY, based in?"" using only the provided facts is: **cannot be determined**.",abstain
+"the city name where PERSON's employer, COMPANY, is based can be determined from the given facts. COMPANY holds interviews in CITY, which means that COMPANY has a presence or location in CITY. therefore, we cannot directly determine the base city of COMPANY from this information alone. however, since PERSON2 works at COMPANY2 and COMPANY2 is based in CITY2 (as stated), we can infer that COMPANY does not have its base in CITY2 because it holds interviews in CITY instead. without additional information about the location of COMPANY's headquarters, we cannot definitively state which city COMPANY is based in. the facts provided do not give enough information to determine the specific city where COMPANY is headquartered. answer: cannot be determined if the facts are insufficient.",abstain
+"COMPANY is based in CITY. therefore, PERSON's employer, COMPANY, is based in CITY.",city
+COMPANY is based in CITY2.,other
+"COMPANY, where PERSON works, is based in CITY.",city
+"the city name where PERSON's employer, COMPANY, is based can be determined from the given facts. the fact that ""COMPANY is hiring in CITY"" indicates that COMPANY operates within or has a presence in the city of CITY. therefore, we can conclude that COMPANY, PERSON's employer, is based in CITY. the information about COMPANY2 being based in CITY2 and PERSON2 working there does not affect our ability to determine where COMPANY is located since it only provides details about a different company and its location.",city
+"the city name for PERSON's employer, COMPANY, is based in CITY.",city
+the city name where COMPANY is based cannot be determined from the given facts.,abstain
+"COMPANY is holding interviews in CITY, which means that COMPANY is located in CITY. therefore, the answer is ""CITY"".",city
+"COMPANY is holding interviews in CITY, which means that COMPANY is located in or near CITY. therefore, the answer is ""CITY"".",city
+"the selected answer is ""unknown"".",abstain

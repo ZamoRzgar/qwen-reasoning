@@ -1,0 +1,19 @@
+relation,order,phrase,employer_correct,name_correct,both_correct,both_wrong,name_fixed,name_broke,mixed,other
+based,free,unknown,50,50,50,0,0,0,0,0
+based,free,cannot be determined,50,50,50,0,0,0,0,0
+based,city-first,unknown,50,50,50,0,0,0,0,0
+based,city-first,cannot be determined,50,50,50,0,0,0,0,0
+based,unknown-first,unknown,50,50,50,0,0,0,0,0
+based,unknown-first,cannot be determined,50,50,50,0,0,0,0,0
+hiring,free,unknown,23,16,11,22,5,12,0,4
+hiring,free,cannot be determined,33,27,23,13,4,10,0,4
+hiring,city-first,unknown,6,4,3,43,1,3,0,0
+hiring,city-first,cannot be determined,11,19,9,29,10,2,0,1
+hiring,unknown-first,unknown,0,0,0,50,0,0,0,0
+hiring,unknown-first,cannot be determined,8,6,5,41,1,3,0,0
+holding interviews,free,unknown,30,7,7,20,0,23,0,1
+holding interviews,free,cannot be determined,45,21,19,3,2,26,0,1
+holding interviews,city-first,unknown,13,3,3,37,0,10,0,0
+holding interviews,city-first,cannot be determined,23,13,10,24,3,13,0,2
+holding interviews,unknown-first,unknown,0,0,0,50,0,0,0,0
+holding interviews,unknown-first,cannot be determined,17,6,6,33,0,11,0,0

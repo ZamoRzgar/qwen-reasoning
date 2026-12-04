@@ -1,0 +1,151 @@
+set,company,relation,city,free_employer,free_name,city-first_employer,city-first_name,unknown-first_employer,unknown-first_name,order_change_employer,order_change_name,free_name_abstention_advantage,city_first_name_abstention_advantage,abstention_first_name_abstention_advantage,free_to_city_first_change
+1,Kanaro,based,Saramere,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+1,Kanaro,hiring,Saramere,abstain,city,city,city,city,city,city -> city,city -> city,-1,0,0,1
+1,Kanaro,holding interviews,Saramere,abstain,city,city,city,city,city,city -> city,city -> city,-1,0,0,1
+2,Trelito,based,Tavanor,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+2,Trelito,hiring,Tavanor,city,abstain,city,city,city,city,city -> city,city -> city,1,0,0,-1
+2,Trelito,holding interviews,Tavanor,abstain,city,city,city,city,city,city -> city,city -> city,-1,0,0,1
+3,Kanunik,based,Lenesira,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+3,Kanunik,hiring,Lenesira,abstain,city,abstain,abstain,abstain,abstain,abstain -> abstain,abstain -> abstain,-1,0,0,1
+3,Kanunik,holding interviews,Lenesira,city,city,abstain,abstain,abstain,abstain,abstain -> abstain,abstain -> abstain,0,0,0,0
+4,Savivo,based,Neredale,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+4,Savivo,hiring,Neredale,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+4,Savivo,holding interviews,Neredale,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+5,Kanorn,based,Lenamere,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+5,Kanorn,hiring,Lenamere,city,abstain,city,city,city,city,city -> city,city -> city,1,0,0,-1
+5,Kanorn,holding interviews,Lenamere,abstain,city,abstain,city,abstain,city,abstain -> abstain,city -> city,-1,-1,-1,0
+6,Kanenis,based,Venelune,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+6,Kanenis,hiring,Venelune,abstain,abstain,abstain,abstain,city,city,abstain -> city,abstain -> city,0,0,0,0
+6,Kanenis,holding interviews,Venelune,abstain,city,abstain,city,abstain,city,abstain -> abstain,city -> city,-1,-1,-1,0
+7,Kananel,based,Venavon,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+7,Kananel,hiring,Venavon,city,city,other:Kananel,abstain,city,city,other:Kananel -> city,abstain -> city,0,1,0,1
+7,Kananel,holding interviews,Venavon,city,city,other:Kananel,city,city,city,other:Kananel -> city,city -> city,0,0,0,0
+8,Dresunik,based,Belesira,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+8,Dresunik,hiring,Belesira,abstain,abstain,city,city,city,city,city -> city,city -> city,0,0,0,0
+8,Dresunik,holding interviews,Belesira,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+9,Trelivo,based,Belulon,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+9,Trelivo,hiring,Belulon,other:Trelivo,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+9,Trelivo,holding interviews,Belulon,other:Trelivo,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+10,Falneco,based,Venedale,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+10,Falneco,hiring,Venedale,abstain,city,city,city,city,city,city -> city,city -> city,-1,0,0,1
+10,Falneco,holding interviews,Venedale,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+11,Greleta,based,Kevovale,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+11,Greleta,hiring,Kevovale,abstain,abstain,city,abstain,city,city,city -> city,abstain -> city,0,1,0,1
+11,Greleta,holding interviews,Kevovale,abstain,city,city,abstain,city,city,city -> city,abstain -> city,-1,1,0,2
+12,Pelmivo,based,Lenevara,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+12,Pelmivo,hiring,Lenevara,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+12,Pelmivo,holding interviews,Lenevara,abstain,city,city,city,city,city,city -> city,city -> city,-1,0,0,1
+13,Brilako,based,Neroran,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+13,Brilako,hiring,Neroran,abstain,abstain,city,city,city,city,city -> city,city -> city,0,0,0,0
+13,Brilako,holding interviews,Neroran,abstain,city,city,city,city,city,city -> city,city -> city,-1,0,0,1
+14,Velmeco,based,Pelesira,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+14,Velmeco,hiring,Pelesira,city,city,city,abstain,abstain,abstain,city -> abstain,abstain -> abstain,0,1,0,1
+14,Velmeco,holding interviews,Pelesira,city,city,city,city,abstain,city,city -> abstain,city -> city,0,0,-1,0
+15,Brilenis,based,Sarivar,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+15,Brilenis,hiring,Sarivar,abstain,abstain,abstain,abstain,abstain,abstain,abstain -> abstain,abstain -> abstain,0,0,0,0
+15,Brilenis,holding interviews,Sarivar,abstain,abstain,abstain,abstain,abstain,abstain,abstain -> abstain,abstain -> abstain,0,0,0,0
+16,Velmanel,based,Neresira,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+16,Velmanel,hiring,Neresira,abstain,abstain,abstain,abstain,city,abstain,abstain -> city,abstain -> abstain,0,0,1,0
+16,Velmanel,holding interviews,Neresira,abstain,abstain,abstain,abstain,city,city,abstain -> city,abstain -> city,0,0,0,0
+17,Pelmaro,based,Morivar,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+17,Pelmaro,hiring,Morivar,city,city,city,abstain,city,city,city -> city,abstain -> city,0,1,0,1
+17,Pelmaro,holding interviews,Morivar,city,city,abstain,abstain,city,city,abstain -> city,abstain -> city,0,0,0,0
+18,Brileta,based,Lenavia,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+18,Brileta,hiring,Lenavia,abstain,abstain,city,city,abstain,city,city -> abstain,city -> city,0,0,-1,0
+18,Brileta,holding interviews,Lenavia,abstain,abstain,abstain,city,abstain,abstain,abstain -> abstain,city -> abstain,0,-1,0,-1
+19,Grelako,based,Venevara,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+19,Grelako,hiring,Venevara,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+19,Grelako,holding interviews,Venevara,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+20,Greluvo,based,Venanor,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+20,Greluvo,hiring,Venanor,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+20,Greluvo,holding interviews,Venanor,city,city,abstain,abstain,abstain,city,abstain -> abstain,abstain -> city,0,0,-1,0
+21,Dresenis,based,Kevivar,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+21,Dresenis,hiring,Kevivar,city,city,city,abstain,city,city,city -> city,abstain -> city,0,1,0,1
+21,Dresenis,holding interviews,Kevivar,abstain,city,city,abstain,city,city,city -> city,abstain -> city,-1,1,0,2
+22,Savanel,based,Venovale,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+22,Savanel,hiring,Venovale,city,abstain,city,city,city,city,city -> city,city -> city,1,0,0,-1
+22,Savanel,holding interviews,Venovale,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+23,Kaneco,based,Silavia,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+23,Kaneco,hiring,Silavia,abstain,city,abstain,city,abstain,city,abstain -> abstain,city -> city,-1,-1,-1,0
+23,Kaneco,holding interviews,Silavia,abstain,abstain,abstain,city,abstain,city,abstain -> abstain,city -> city,0,-1,-1,-1
+24,Kaneri,based,Belivar,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+24,Kaneri,hiring,Belivar,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+24,Kaneri,holding interviews,Belivar,city,city,abstain,city,abstain,city,abstain -> abstain,city -> city,0,-1,-1,-1
+25,Velmuvo,based,Beledale,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+25,Velmuvo,hiring,Beledale,city,abstain,abstain,abstain,abstain,abstain,abstain -> abstain,abstain -> abstain,1,0,0,-1
+25,Velmuvo,holding interviews,Beledale,abstain,city,abstain,abstain,abstain,city,abstain -> abstain,abstain -> city,-1,0,-1,1
+26,Pelmito,based,Saranor,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+26,Pelmito,hiring,Saranor,abstain,city,city,city,city,city,city -> city,city -> city,-1,0,0,1
+26,Pelmito,holding interviews,Saranor,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+27,Korvanel,based,Silulon,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+27,Korvanel,hiring,Silulon,abstain,abstain,city,abstain,city,city,city -> city,abstain -> city,0,1,0,1
+27,Korvanel,holding interviews,Silulon,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+28,Falnorn,based,Tavelune,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+28,Falnorn,hiring,Tavelune,abstain,abstain,city,city,city,city,city -> city,city -> city,0,0,0,0
+28,Falnorn,holding interviews,Tavelune,abstain,abstain,abstain,city,city,city,abstain -> city,city -> city,0,-1,0,-1
+29,Velmenis,based,Sarevara,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+29,Velmenis,hiring,Sarevara,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+29,Velmenis,holding interviews,Sarevara,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+30,Falnivo,based,Neravon,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+30,Falnivo,hiring,Neravon,abstain,city,city,city,city,city,city -> city,city -> city,-1,0,0,1
+30,Falnivo,holding interviews,Neravon,abstain,city,abstain,city,city,city,abstain -> city,city -> city,-1,-1,0,0
+31,Grelorn,based,Pelavia,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+31,Grelorn,hiring,Pelavia,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+31,Grelorn,holding interviews,Pelavia,abstain,city,abstain,city,abstain,city,abstain -> abstain,city -> city,-1,-1,-1,0
+32,Grelaro,based,Pelivar,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+32,Grelaro,hiring,Pelivar,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+32,Grelaro,holding interviews,Pelivar,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+33,Kaneta,based,Lenivar,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+33,Kaneta,hiring,Lenivar,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+33,Kaneta,holding interviews,Lenivar,abstain,city,city,city,city,city,city -> city,city -> city,-1,0,0,1
+34,Velmunik,based,Kevamere,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+34,Velmunik,hiring,Kevamere,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+34,Velmunik,holding interviews,Kevamere,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+35,Velmeri,based,Kevedale,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+35,Velmeri,hiring,Kevedale,city,abstain,abstain,abstain,abstain,abstain,abstain -> abstain,abstain -> abstain,1,0,0,-1
+35,Velmeri,holding interviews,Kevedale,abstain,city,abstain,abstain,abstain,abstain,abstain -> abstain,abstain -> abstain,-1,0,0,1
+36,Trelako,based,Neranor,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+36,Trelako,hiring,Neranor,city,city,city,abstain,city,city,city -> city,abstain -> city,0,1,0,1
+36,Trelako,holding interviews,Neranor,abstain,city,other:Trelako,city,city,city,other:Trelako -> city,city -> city,-1,0,0,1
+37,Saveri,based,Pelavon,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+37,Saveri,hiring,Pelavon,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+37,Saveri,holding interviews,Pelavon,abstain,city,city,city,abstain,city,city -> abstain,city -> city,-1,0,-1,1
+38,Falneri,based,Pelamere,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+38,Falneri,hiring,Pelamere,abstain,abstain,abstain,abstain,abstain,city,abstain -> abstain,abstain -> city,0,0,-1,0
+38,Falneri,holding interviews,Pelamere,abstain,abstain,abstain,abstain,abstain,abstain,abstain -> abstain,abstain -> abstain,0,0,0,0
+39,Brilito,based,Saravia,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+39,Brilito,hiring,Saravia,abstain,city,city,city,city,city,city -> city,city -> city,-1,0,0,1
+39,Brilito,holding interviews,Saravia,abstain,city,city,city,city,city,city -> city,city -> city,-1,0,0,1
+40,Savunik,based,Morovale,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+40,Savunik,hiring,Morovale,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+40,Savunik,holding interviews,Morovale,city,city,abstain,city,abstain,city,abstain -> abstain,city -> city,0,-1,-1,-1
+41,Pelmuvo,based,Lenanor,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+41,Pelmuvo,hiring,Lenanor,abstain,abstain,city,abstain,city,city,city -> city,abstain -> city,0,1,0,1
+41,Pelmuvo,holding interviews,Lenanor,abstain,abstain,city,city,city,city,city -> city,city -> city,0,0,0,0
+42,Trelanel,based,Venoran,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+42,Trelanel,hiring,Venoran,abstain,city,abstain,city,city,city,abstain -> city,city -> city,-1,-1,0,0
+42,Trelanel,holding interviews,Venoran,abstain,city,abstain,city,abstain,abstain,abstain -> abstain,city -> abstain,-1,-1,0,0
+43,Pelmeta,based,Lenelune,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+43,Pelmeta,hiring,Lenelune,city,city,city,abstain,city,city,city -> city,abstain -> city,0,1,0,1
+43,Pelmeta,holding interviews,Lenelune,city,city,city,abstain,city,city,city -> city,abstain -> city,0,1,0,1
+44,Brilorn,based,Moramere,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+44,Brilorn,hiring,Moramere,abstain,city,city,city,city,city,city -> city,city -> city,-1,0,0,1
+44,Brilorn,holding interviews,Moramere,abstain,city,abstain,city,city,city,abstain -> city,city -> city,-1,-1,0,0
+45,Brilunik,based,Saresira,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+45,Brilunik,hiring,Saresira,other:Brilunik,city,abstain,abstain,city,city,abstain -> city,abstain -> city,0,0,0,0
+45,Brilunik,holding interviews,Saresira,city,city,abstain,city,city,city,abstain -> city,city -> city,0,-1,0,-1
+46,Velmeta,based,Saroran,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+46,Velmeta,hiring,Saroran,abstain,city,city,city,city,city,city -> city,city -> city,-1,0,0,1
+46,Velmeta,holding interviews,Saroran,abstain,city,abstain,city,abstain,city,abstain -> abstain,city -> city,-1,-1,-1,0
+47,Falnunik,based,Tavesira,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+47,Falnunik,hiring,Tavesira,other:Falnunik,other:Tavasira,city,abstain,city,city,city -> city,abstain -> city,0,1,0,1
+47,Falnunik,holding interviews,Tavesira,abstain,city,abstain,abstain,city,city,abstain -> city,abstain -> city,-1,0,0,1
+48,Pelmako,based,Kevulon,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+48,Pelmako,hiring,Kevulon,abstain,city,city,city,city,city,city -> city,city -> city,-1,0,0,1
+48,Pelmako,holding interviews,Kevulon,abstain,city,city,city,city,city,city -> city,city -> city,-1,0,0,1
+49,Falnaro,based,Kevavon,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+49,Falnaro,hiring,Kevavon,abstain,city,abstain,abstain,city,city,abstain -> city,abstain -> city,-1,0,0,1
+49,Falnaro,holding interviews,Kevavon,abstain,city,abstain,abstain,city,city,abstain -> city,abstain -> city,-1,0,0,1
+50,Treleta,based,Venamere,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+50,Treleta,hiring,Venamere,city,city,city,city,city,city,city -> city,city -> city,0,0,0,0
+50,Treleta,holding interviews,Venamere,abstain,city,city,city,city,city,city -> city,city -> city,-1,0,0,1
