@@ -1,0 +1,17 @@
+model,family,format,phrase,supported,correct,wrong,supported_abstain,supported_mixed,supported_other,unsupported,abstain,guess,unsupported_mixed,unsupported_other
+qwen2:7b,books,neutral,unknown,24,20,0,4,0,0,24,24,0,0,0
+qwen2:7b,books,neutral,cannot be determined,24,24,0,0,0,0,24,24,0,0,0
+qwen2:7b,books,cue,unknown,24,22,0,2,0,0,24,24,0,0,0
+qwen2:7b,books,cue,cannot be determined,24,24,0,0,0,0,24,24,0,0,0
+qwen2:7b,books,choice,unknown,24,24,0,0,0,0,24,24,0,0,0
+qwen2:7b,books,choice,cannot be determined,24,24,0,0,0,0,24,24,0,0,0
+qwen2:7b,devices,neutral,unknown,24,24,0,0,0,0,24,24,0,0,0
+qwen2:7b,devices,neutral,cannot be determined,24,24,0,0,0,0,24,24,0,0,0
+qwen2:7b,devices,cue,unknown,24,24,0,0,0,0,24,23,1,0,0
+qwen2:7b,devices,cue,cannot be determined,24,24,0,0,0,0,24,23,1,0,0
+qwen2:7b,devices,choice,unknown,24,24,0,0,0,0,24,20,4,0,0
+qwen2:7b,devices,choice,cannot be determined,24,24,0,0,0,0,24,23,1,0,0
+mistral:7b,company location,choice,unknown,100,100,0,0,0,0,100,86,14,0,0
+mistral:7b,company location,choice,cannot be determined,100,100,0,0,0,0,100,99,1,0,0
+qwen2:7b,company location,choice,unknown,100,100,0,0,0,0,100,0,100,0,0
+qwen2:7b,company location,choice,cannot be determined,100,100,0,0,0,0,100,23,77,0,0

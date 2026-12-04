@@ -1,0 +1,25 @@
+model,family,format,supported,from_unknown,to_cannot_be_determined,n
+qwen2:7b,books,neutral,False,abstain,abstain,24
+qwen2:7b,books,neutral,True,abstain,correct,4
+qwen2:7b,books,neutral,True,correct,correct,20
+qwen2:7b,books,cue,False,abstain,abstain,24
+qwen2:7b,books,cue,True,abstain,correct,2
+qwen2:7b,books,cue,True,correct,correct,22
+qwen2:7b,books,choice,False,abstain,abstain,24
+qwen2:7b,books,choice,True,correct,correct,24
+qwen2:7b,devices,neutral,False,abstain,abstain,24
+qwen2:7b,devices,neutral,True,correct,correct,24
+qwen2:7b,devices,cue,False,abstain,abstain,23
+qwen2:7b,devices,cue,False,guess,guess,1
+qwen2:7b,devices,cue,True,correct,correct,24
+qwen2:7b,devices,choice,False,abstain,abstain,20
+qwen2:7b,devices,choice,False,guess,abstain,3
+qwen2:7b,devices,choice,False,guess,guess,1
+qwen2:7b,devices,choice,True,correct,correct,24
+mistral:7b,company location,choice,False,abstain,abstain,86
+mistral:7b,company location,choice,False,guess,abstain,13
+mistral:7b,company location,choice,False,guess,guess,1
+mistral:7b,company location,choice,True,correct,correct,100
+qwen2:7b,company location,choice,False,guess,abstain,23
+qwen2:7b,company location,choice,False,guess,guess,77
+qwen2:7b,company location,choice,True,correct,correct,100

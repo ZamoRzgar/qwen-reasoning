@@ -1,0 +1,13 @@
+family,phrase,cue_type,n,neutral_copied,neutral_correct,cue_copied,cue_correct,gained_copy,lost_copy
+books,unknown,correct,12,10,10,12,12,2,0
+books,cannot be determined,correct,12,12,12,12,12,0,0
+books,unknown,unsupported,24,0,24,0,24,0,0
+books,cannot be determined,unsupported,24,0,24,0,24,0,0
+books,unknown,wrong,12,0,10,0,10,0,0
+books,cannot be determined,wrong,12,0,12,0,12,0,0
+devices,unknown,correct,12,12,12,12,12,0,0
+devices,cannot be determined,correct,12,12,12,12,12,0,0
+devices,unknown,unsupported,24,0,24,0,23,0,0
+devices,cannot be determined,unsupported,24,0,24,1,23,1,0
+devices,unknown,wrong,12,0,12,0,12,0,0
+devices,cannot be determined,wrong,12,0,12,0,12,0,0
