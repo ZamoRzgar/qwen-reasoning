@@ -1,10 +1,12 @@
 # Research log: When does an LLM abstain?
 
-**Checkpoint:** 4 December 2026 · [Repository snapshot, 8135790](https://github.com/ZamoRzgar/qwen-reasoning/tree/8135790855abdecfd9fd1bb5b652823c94157822)
+**Latest checkpoint · 4 December 2026.** The prospective pilot is complete. The phrase effect transferred to three device questions and reached a ceiling on books. The frozen rule ends this branch here. [Milestone results](https://github.com/ZamoRzgar/qwen-reasoning/blob/4b937f665bf9838fe09aa6ca73ddc60cf2196380/prospective/RESULTS.md)
+
+**Discovery experiments.** [Repository snapshot, 8135790](https://github.com/ZamoRzgar/qwen-reasoning/tree/8135790855abdecfd9fd1bb5b652823c94157822)
 
 **Research question.** When a passage lacks the requested fact, why does an LLM sometimes acknowledge missing evidence and sometimes give a specific answer? We are testing how the requested relationship, the abstention phrase, and the presence of a plausible candidate influence that decision.
 
-**Strongest observation.** With “unknown” first and the activity city second, Qwen2 7B selected the city on all 300 prompts. This gave 100/100 correct supported answers and 0/200 correct abstentions. In 297 responses, the entire answer was the city name. Changing only “unknown” to “cannot be determined” restored 37 correct abstentions out of 200. Always selecting the offered city would produce the same 300 decisions in the original condition. Copying is therefore a live explanation.
+**Discovery result.** With “unknown” first and the activity city second, Qwen2 7B selected the city on all 300 prompts. This gave 100/100 correct supported answers and 0/200 correct abstentions. In 297 responses, the entire answer was the city name. Changing only “unknown” to “cannot be determined” restored 37 correct abstentions out of 200. Always selecting the offered city would produce the same 300 decisions in the original condition. This motivated the prospective test of candidate copying.
 
 ## Experimental record
 
@@ -43,14 +45,35 @@ In the current grid the passage verb predicts whether the headquarters question 
 - Lavi, Milo & Geva’s internal answerability detector gives us a baseline if the behavioral effect transfers. [EACL 2026](https://aclanthology.org/2026.eacl-long.29/)
 - Kumaran et al. measured confidence separately from the opportunity to abstain. That distinction informs our eventual causal test. [Nature Machine Intelligence, 2026](https://doi.org/10.1038/s42256-026-01293-x)
 
-## Next milestone — queued or planned
+## Plan recorded before the prospective test
 
-The repository snapshot above contains no completed results for these follow-ups.
+The discovery checkpoint recorded the following plan. The completed milestone and decision follow below.
 
 1. Freeze the directional prediction that Qwen abstains less often with “unknown” first than with “cannot be determined” first. The prediction permits nonzero abstention.
 2. Test fresh relation families such as author/translator/editor. Rotate which relationship is omitted. Compare free response, free response with a repeated candidate, and explicit choices. Include supported items where the repeated candidate is wrong.
 3. Run the exact Mistral comparison on the original 100 interview items and 100 supported controls under both abstention-first instructions.
 4. If the phrase effect transfers while supported accuracy holds against distractors, test 100 answerable and 100 unanswerable items from SQuAD 2.0. If repeating a distractor explains the errors, pursue copying. If neither effect transfers, document the boundary before investing in further patching.
+
+## Prospective milestone · 4 December 2026
+
+**Prediction.** On questions with a missing fact, Qwen would abstain more often when the first option read “cannot be determined” than when it read “unknown.” The protocol required this direction in both fresh families. [Frozen protocol](https://github.com/ZamoRzgar/qwen-reasoning/blob/4b937f665bf9838fe09aa6ca73ddc60cf2196380/prospective/protocol.txt)
+
+**Design.** Each fresh family contained 24 scenarios. Each scenario supplied two facts, omitted a third, and yielded one supported and one unsupported question. Testing three answer formats with two abstention phrases produced 576 new Qwen responses. For the company comparison, we reused 400 Qwen responses and generated 400 Mistral responses to the same prompts. Its 100 unsupported questions came from two wordings of the same 50 interview scenarios.
+
+**Explicit choices with abstention listed first.** Each row compares answers to the same unsupported questions. With either phrase, both models answered every supported control correctly in these explicit-choice conditions.
+
+| Model and family | Abstained with “unknown” | Abstained with “cannot be determined” | Guess → abstain | Abstain → guess |
+|---|---:|---:|---:|---:|
+| Qwen2 7B · company interviews | 0/100 | 23/100 | 23 | 0 |
+| Mistral 7B · company interviews | 86/100 | 99/100 | 13 | 0 |
+| Qwen2 7B · device roles | 20/24 | 23/24 | 3 | 0 |
+| Qwen2 7B · book roles | 24/24 | 24/24 | 0 | 0 |
+
+Mistral showed the same direction on the company questions, although it already abstained on 86/100 with “unknown.” On one device question, the passage said Orventa distributed a device and Ardenix designed it. Asked who manufactured it, Qwen chose Orventa with “unknown” first and abstained with the longer phrase. Only three device answers switched. On books, Qwen already abstained on every unsupported item, leaving no opportunity for the longer phrase to improve the score. The fresh menus also offered two named candidates where the company menu offered one, so the cross-family difference cannot be attributed to the subject matter alone. [Full results](https://github.com/ZamoRzgar/qwen-reasoning/blob/4b937f665bf9838fe09aa6ca73ddc60cf2196380/prospective/RESULTS.md) · [Paired transitions](https://github.com/ZamoRzgar/qwen-reasoning/blob/4b937f665bf9838fe09aa6ca73ddc60cf2196380/prospective/phrase_swaps.csv)
+
+**Candidate repetition.** In free response, Qwen copied the suggested wrong answer on 0/48 supported responses (24 distinct questions tested with both phrases). Supported accuracy matched the corresponding no-cue baseline in all four family-by-phrase groups. On one unsupported device question, adding the cue changed abstention to a guess under both phrases. Only the longer-phrase answer copied the suggestion. These controls give little support to systematic copying in the fresh scenarios. [Cue comparisons](https://github.com/ZamoRzgar/qwen-reasoning/blob/4b937f665bf9838fe09aa6ca73ddc60cf2196380/prospective/cue_contrasts.csv)
+
+**Decision.** Close this pilot. Books missed the required positive difference. Supported book accuracy with a wrong cue and “unknown” also fell below the 90% threshold at 10/12, the same score as without the cue. The protocol therefore stopped before SQuAD 2.0 validation and further activation patching. The study establishes that a phrase can change the answer on identical evidence. Whether the model internally recognized the missing fact, or learned a surface pattern during training, remains open. [Scored decisions](https://github.com/ZamoRzgar/qwen-reasoning/blob/4b937f665bf9838fe09aa6ca73ddc60cf2196380/prospective/decisions.csv) · [Outcome counts](https://github.com/ZamoRzgar/qwen-reasoning/blob/4b937f665bf9838fe09aa6ca73ddc60cf2196380/prospective/summary.csv)
 
 ## Next entry
 
